@@ -1,0 +1,41 @@
+export type Tool = { name: string; description: string; slug: string; category: string; icon: string; popular?: boolean; status?: 'planned' | 'prototype' };
+
+export const tools: Tool[] = [
+  { name: 'Merge PDF', description: 'Combine multiple PDF files into one document in the order you choose.', slug: 'merge-pdf', category: 'Organize PDF', icon: 'merge', popular: true, status: 'prototype' },
+  { name: 'Split PDF', description: 'Separate selected pages or split a PDF into multiple files.', slug: 'split-pdf', category: 'Organize PDF', icon: 'split', popular: true },
+  { name: 'Compress PDF', description: 'Reduce PDF file size while keeping documents easy to read.', slug: 'compress-pdf', category: 'Optimize PDF', icon: 'compress', popular: true },
+  { name: 'PDF to Word', description: 'Convert PDF documents into editable Word files.', slug: 'pdf-to-word', category: 'Convert PDF', icon: 'word' },
+  { name: 'PDF to Excel', description: 'Extract tables and data into spreadsheet format.', slug: 'pdf-to-excel', category: 'Convert PDF', icon: 'excel' },
+  { name: 'PDF to PowerPoint', description: 'Turn PDF pages into an editable presentation.', slug: 'pdf-to-powerpoint', category: 'Convert PDF', icon: 'slides' },
+  { name: 'Word to PDF', description: 'Convert DOC and DOCX documents into PDF files.', slug: 'word-to-pdf', category: 'Convert PDF', icon: 'word', popular: true },
+  { name: 'Excel to PDF', description: 'Export spreadsheets as shareable PDF documents.', slug: 'excel-to-pdf', category: 'Convert PDF', icon: 'excel' },
+  { name: 'PowerPoint to PDF', description: 'Convert PPT and PPTX presentations into PDF.', slug: 'powerpoint-to-pdf', category: 'Convert PDF', icon: 'slides' },
+  { name: 'Edit PDF', description: 'Add text, shapes, highlights and annotations to a PDF.', slug: 'edit-pdf', category: 'Edit PDF', icon: 'edit' },
+  { name: 'PDF to JPG', description: 'Convert PDF pages into JPG images.', slug: 'pdf-to-jpg', category: 'Convert PDF', icon: 'image' },
+  { name: 'JPG to PDF', description: 'Turn JPG images into a single PDF document.', slug: 'jpg-to-pdf', category: 'Convert PDF', icon: 'image' },
+  { name: 'Sign PDF', description: 'Add your signature to PDF documents.', slug: 'sign-pdf', category: 'Edit PDF', icon: 'sign' },
+  { name: 'Watermark PDF', description: 'Stamp text or an image across your PDF pages.', slug: 'watermark-pdf', category: 'Edit PDF', icon: 'stamp' },
+  { name: 'Rotate PDF', description: 'Rotate individual pages or an entire document.', slug: 'rotate-pdf', category: 'Organize PDF', icon: 'rotate' },
+  { name: 'Unlock PDF', description: 'Remove password protection when you are authorised to do so.', slug: 'unlock-pdf', category: 'PDF Security', icon: 'unlock' },
+  { name: 'Protect PDF', description: 'Add password protection to sensitive PDF files.', slug: 'protect-pdf', category: 'PDF Security', icon: 'lock' },
+  { name: 'Organize PDF', description: 'Reorder, remove and rearrange PDF pages.', slug: 'organize-pdf', category: 'Organize PDF', icon: 'organize' },
+  { name: 'OCR PDF', description: 'Make scanned documents searchable with text recognition.', slug: 'ocr-pdf', category: 'PDF Intelligence', icon: 'scan' },
+  { name: 'Page Numbers', description: 'Add page numbers with flexible placement and styling.', slug: 'page-numbers', category: 'Edit PDF', icon: 'numbers' },
+  { name: 'Compare PDF', description: 'Compare two document versions and identify differences.', slug: 'compare-pdf', category: 'PDF Intelligence', icon: 'compare' },
+  { name: 'Redact PDF', description: 'Permanently remove sensitive information from a document.', slug: 'redact-pdf', category: 'PDF Security', icon: 'redact' },
+  { name: 'Crop PDF', description: 'Trim page margins or crop selected areas.', slug: 'crop-pdf', category: 'Edit PDF', icon: 'crop' },
+  { name: 'PDF to Markdown', description: 'Extract document structure into Markdown.', slug: 'pdf-to-markdown', category: 'Convert PDF', icon: 'markdown' },
+  { name: 'AI PDF Summarizer', description: 'Create a concise summary of a document.', slug: 'ai-pdf-summarizer', category: 'PDF Intelligence', icon: 'ai', status: 'planned' },
+  { name: 'Ask a PDF', description: 'Ask questions and find information inside a document.', slug: 'ask-pdf', category: 'PDF Intelligence', icon: 'ai', status: 'planned' },
+  { name: 'Image Compressor', description: 'Reduce image file size for faster sharing and websites.', slug: 'image-compressor', category: 'Image Tools', icon: 'image' },
+  { name: 'Image Resizer', description: 'Resize images to your required dimensions.', slug: 'image-resizer', category: 'Image Tools', icon: 'image' },
+  { name: 'JPG to PNG', description: 'Convert JPG images into PNG format.', slug: 'jpg-to-png', category: 'Image Tools', icon: 'image' },
+  { name: 'EMI Calculator', description: 'Estimate monthly loan instalments and total interest.', slug: 'emi-calculator', category: 'Calculators', icon: 'calculator', popular: true },
+  { name: 'GST Calculator', description: 'Calculate GST amounts and inclusive or exclusive prices.', slug: 'gst-calculator', category: 'Calculators', icon: 'calculator' },
+  { name: 'Percentage Calculator', description: 'Calculate percentages, increases, decreases and discounts.', slug: 'percentage-calculator', category: 'Calculators', icon: 'calculator' },
+  { name: 'Age Calculator', description: 'Calculate age in years, months and days.', slug: 'age-calculator', category: 'Calculators', icon: 'calendar' },
+  { name: 'Word Counter', description: 'Count words, characters, sentences and reading time.', slug: 'word-counter', category: 'Productivity', icon: 'text' },
+  { name: 'Text Case Converter', description: 'Change text to upper, lower, title and sentence case.', slug: 'text-case-converter', category: 'Productivity', icon: 'text' }
+];
+
+export const categories = ['All Tools', 'Workflows', 'Organize PDF', 'Optimize PDF', 'Convert PDF', 'Edit PDF', 'PDF Security', 'PDF Intelligence', 'Image Tools', 'Calculators', 'Productivity'];
